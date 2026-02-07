@@ -1,0 +1,41 @@
+# Eclipse files
+.metadata/
+.classpath
+.project
+.settings/
+
+# Build folders
+/bin/
+/build/
+/target/
+
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ (if opened there)
+.idea/
+*.iml
+
+# VS Code (optional)
+.vscode/
+
+# Maven (if used)
+target/
+
+# Gradle (if used)
+.gradle/
+build/
+
+# MySQL connector jar (optional if local)
+mysql-connector*.jar
+
+# Temporary files
+*.tmp
+*.swp
